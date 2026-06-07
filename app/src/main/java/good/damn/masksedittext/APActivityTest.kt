@@ -6,6 +6,7 @@ import android.widget.LinearLayout
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.AppCompatEditText
 import androidx.appcompat.widget.LinearLayoutCompat
+import good.damn.masksedittext.watcher.APWatcherIPv4
 import good.damn.masksedittext.watcher.APWatcherTextRightState
 import good.damn.masksedittext.watcher.APWatcherTextTime
 
@@ -54,6 +55,14 @@ class APActivityTest
                     3
                 )
 
+                addWatcherText {
+                    it.setText(
+                        "0.0.0.0"
+                    )
+                    APWatcherIPv4(
+                        it
+                    )
+                }
             }
         )
     }
